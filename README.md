@@ -1,3 +1,5 @@
+<img src="public/favicon.svg" width="72" height="72" alt="">
+
 # Finiquito
 
 **¿Te conviene lo que te ofrecen al salir?** Escribes tus datos y lo que te ofrece la empresa. Finiquito lo compara con lo que marca la Ley Federal del Trabajo y con lo que podrías reclamar si demandas, concepto por concepto y con su artículo. También te dice hasta qué día puedes reclamar.

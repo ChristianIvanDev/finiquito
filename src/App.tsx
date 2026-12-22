@@ -32,7 +32,7 @@ export function App() {
     <div className="app">
       <header className="cabecera no-imprimir">
         <a className="marca" href="./">
-          <span className="marca__sello" aria-hidden="true">F</span>
+          <img className="marca__logo" src="favicon.svg" alt="" width="34" height="34" />
           <span>Finiquito</span>
         </a>
         <div className="cabecera__acciones">
